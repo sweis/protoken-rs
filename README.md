@@ -4,7 +4,7 @@
 
 **Warning**: This code is experimental and not ready for production. It is mostly AI generated and has not had human review.
 
-Supports a NIST MAC and the NIST post-quantum signatures:
+Supports a NIST MAC and the NIST post-quantum signatures. These are CNSA 2.0 standard plus Falcon and do not constitute a particular list of recommendations. They are here for experimental evaluation. Note that's why it uses SHA384 instead of SHA256.
 
 | ID | Name | Standard | NIST level | Secret key | Public key | Signature |
 |---|---|---|---|---|---|---|
